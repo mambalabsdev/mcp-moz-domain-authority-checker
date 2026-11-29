@@ -214,7 +214,7 @@ server.registerTool(
       "Give a list of domains or URLs and your own Moz API token. Returns one row per target with Moz Domain Authority, Page Authority, Spam Score, linking root domains, and link counts from the official Moz API. Your Moz plan quota is used for each target. Pay per event on Apify: 0.006 USD per domain row.",
     annotations: {
       title: "Get Moz Domain Authority on your own Moz key",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
