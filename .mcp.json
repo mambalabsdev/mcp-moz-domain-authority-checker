@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-moz-domain-authority-checker"
+        "@mambalabsdev/mcp-moz-domain-authority-checker@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
