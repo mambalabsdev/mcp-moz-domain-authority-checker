@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Moz Domain Authority Checker actor on Apify. Mo
 
 ## What it does
 
-Give a list of domains or URLs and your own Moz API token. The actor sends them to the official Moz API in groups of 25 and returns one row per target with Domain Authority, Page Authority, Spam Score, linking root domains, link counts, and the date Moz last crawled the page. Each target uses your Moz plan quota.
+Give a list of domains or URLs and your own Moz API token. The actor sends them to the official Moz API in groups of 25 and returns one row per target with Domain Authority, Page Authority, Spam Score with its risk band (`spam_risk_band`: low, medium, or high, on Moz's own bands), linking root domains, link counts, and the date Moz last crawled the page. Each target uses your Moz plan quota.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
